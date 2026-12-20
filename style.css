@@ -150,6 +150,17 @@ main { padding: 44px 0 10px; }
   line-height: 1.75;
 }
 
+h2.still-title {
+  font-size: 23px;
+  font-weight: 800;
+  text-align: center;
+  color: var(--navy);
+  margin: 44px 0 36px;
+  padding-top: 28px;
+  border-top: 2px solid var(--line);
+  letter-spacing: 0.02em;
+}
+
 section.block { margin-bottom: 46px; }
 
 h2.section-title {
