@@ -362,6 +362,45 @@ p.intro {
   border: 1px solid var(--line);
 }
 
+/* key concept box (prominent, before step-by-step instructions) */
+.key-box {
+  background: #eaf2fb;
+  border: 2px solid var(--blue);
+  border-radius: var(--radius);
+  padding: 26px 24px;
+  margin: 0 0 36px;
+  box-shadow: var(--shadow-sm);
+}
+
+.key-box h2 {
+  margin: 0 0 16px;
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--navy);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.key-box p {
+  margin: 0 0 14px;
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--ink);
+}
+
+.key-box ol, .key-box ul {
+  margin: 0 0 0;
+  padding-left: 1.3em;
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--ink);
+}
+
+.key-box li { margin-bottom: 12px; }
+.key-box li:last-child { margin-bottom: 0; }
+.key-box strong { color: var(--navy); }
+
 /* footer */
 footer {
   margin-top: 60px;

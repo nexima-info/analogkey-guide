@@ -4,15 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NFCカードの書き換え方 | AnalogKey使い方ガイド</title>
-<meta name="description" content="無料アプリ「NFC Tools」を使ってAnalogKeyカードのリンク先を書き換える方法。">
-<link rel="stylesheet" href="style.css?v=1">
+<meta name="description" content="無料アプリ「NFC Tools」を使ってAnalogKeyカードのリンク先を書き換える方法。複数URLの保存方法と、最初に開くURLの変更方法も解説。">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <header class="site-header">
   <div class="wrap">
     <p class="brand">AnalogKey</p>
     <h1>NFCカードの書き換え方</h1>
-    <p class="lede">無料アプリ「NFC Tools」を使えば、カードに記録されているリンク先を、ご自身で自由に書き換えることができます。</p>
+    <p class="lede">無料アプリ「NFC Tools」を使えば、カードに記録されているリンク先を、ご自身で自由に書き換えることができます。難しい操作はありません。順番に進めていただくだけで大丈夫です。</p>
     <nav class="guide-nav">
       <a href="index.html">パスワード生成カードの使い方</a>
       <a href="nfc.html">NFCカードの読み取り方</a>
@@ -23,13 +23,24 @@
 
 <main class="wrap">
   <section class="block" style="margin-top:8px;">
+    <div class="key-box">
+      <h2>まず知っておいてください</h2>
+      <ol>
+        <li><strong>カードにタッチした時に自動で開くのは、「一番最初に登録したURL」だけです。</strong>カードには複数のURLを保存できますが、2件目以降に追加したURLは、タッチしただけでは開かれません。</li>
+        <li>2件目以降のURLを見たい・使いたい場合は、NFC Toolsアプリの「読む」機能でレコード一覧を開き、見たいものをご自身で選んでタップする必要があります（手順は本ページ後半でご案内します）。</li>
+        <li><strong>タッチして開くURLそのものを変更したい場合</strong>は、新しいURLを追加するだけでは不十分です。先にカードの中身をいったん消去してから、開きたいURLだけを登録し直してください（消去の手順も本ページ後半でご案内します）。</li>
+        <li>カードのメモリ容量（約492バイト）の範囲内であれば、複数のURLをまとめて1枚のカードに保存することもできます。よく使う複数のサイトのリンク集として活用することも可能です。</li>
+      </ol>
+    </div>
+
     <div class="note-box">
-      ご注意：書き換えを行うと、現在カードに記録されているリンクは上書きされ、元に戻せません。心配な場合は、書き換え前に本ページのURLを控えておくことをおすすめします。
+      ご注意：書き換え（書き込み）を行うと、カードの内容は上書き・追加され、元には戻せません。心配な場合は、書き換え前に本ページのURL（このページのアドレス）を控えておくことをおすすめします。
     </div>
   </section>
 
   <section class="block">
-    <h2 class="section-title">手順</h2>
+    <h2 class="section-title">基本の書き換え手順（1つのURLだけを登録する場合）</h2>
+    <p class="intro">まずは最も一般的な使い方として、カードに登録されているURLを「新しい1件だけ」に置き換える手順をご案内します。</p>
 
     <div class="step">
       <div class="step-num">1</div>
@@ -93,10 +104,11 @@
       <div class="step-num">6</div>
       <div class="step-body">
         <h3>URLを入力し、右上のチェックマークで確定する</h3>
-        <p>「https://」に続けて、新しく案内したいページのアドレス（本ページのURLなど）を入力します。入力できたら、画面右上のチェックマーク（✓）をタップして確定してください。</p>
+        <p>「https://」に続けて、新しく案内したいページのアドレスを入力します。入力できたら、画面右上のチェックマーク（✓）をタップして確定してください。</p>
         <div class="step-shot">
-          <img src="images/nfctools-urlinput.jpg?v=2" alt="URL入力画面。https://の続きにアドレスを入力し、右上のチェックマークで確定する">
+          <img src="images/nfctools-urlinput-cookpad.jpg?v=2" alt="URL入力画面。https://の続きにアドレスを入力し、右上のチェックマークで確定する">
         </div>
+        <p class="caption">※画面例ではクックパッドのURLを入力していますが、実際にはご自身が案内したいページのURLを入力してください。</p>
       </div>
     </div>
 
@@ -106,7 +118,7 @@
         <h3>「書く」画面に戻り、「書き込み／○○バイト」をタップする</h3>
         <p>先ほどの「書く」画面に戻ると、追加したURLのレコードが一覧に表示されます。内容に間違いがなければ、下部にある「書き込み／○○バイト」ボタンをタップしてください。</p>
         <div class="step-shot">
-          <img src="images/nfctools-writescreen.jpg?v=2" alt="書く画面。追加したURLレコードと、下部の書き込みボタン">
+          <img src="images/nfctools-writescreen-onerecord.jpg?v=2" alt="書く画面。追加したURLレコードが1件表示され、下部に書き込みボタンがある">
         </div>
       </div>
     </div>
@@ -115,9 +127,9 @@
       <div class="step-num">8</div>
       <div class="step-body">
         <h3>「スキャンの準備ができました」と表示されたら、カードを近づける</h3>
-        <p>「スキャンの準備ができました」というダイアログが表示されたら、AnalogKeyカードをスマートフォンの背面（iPhoneは上部）に数秒間ぴったりと近づけてください。認識されると自動的に書き込みが行われます。</p>
+        <p>「スキャンの準備ができました」というダイアログが表示されたら、AnalogKeyカードをスマートフォンの背面（iPhoneは上部・カメラレンズ付近）に数秒間ぴったりと近づけてください。認識されると自動的に書き込みが行われます。</p>
         <div class="step-shot">
-          <img src="images/nfctools-scanready.jpg?v=2" alt="スキャンの準備ができましたというダイアログ。NFCタグにアクセス">
+          <img src="images/nfctools-scanready-dialog-only.jpg?v=2" alt="スキャンの準備ができましたというダイアログ。NFCタグにアクセス">
         </div>
       </div>
     </div>
@@ -128,7 +140,7 @@
         <h3>書き込み完了後、内容を確認する</h3>
         <p>書き込みが成功すると、自動的に「タグ詳細」画面が表示され、書き込んだURLのレコードやカードの仕様（メモリー情報・データー形式など）を確認できます。表示されたレコードが、手順6で入力したURLになっていればOKです。</p>
         <div class="step-shot">
-          <img src="images/nfctools-tagdetail-new.jpg?v=2" alt="書き込み後に表示されるタグ詳細画面。書き込んだURLレコードが確認できる">
+          <img src="images/nfctools-tagdetail-onerecord.jpg?v=2" alt="書き込み後に表示されるタグ詳細画面。書き込んだURLレコードが1件確認できる">
         </div>
         <p class="caption">書き込み可能回数に上限はありませんが、カードの仕様上の書き換え耐性には限りがあります（一般的なNFCカード同様、頻繁な書き換えは推奨されません）。</p>
       </div>
@@ -139,6 +151,113 @@
       <div class="step-body">
         <h3>入力したURLを間違えた・変更したい場合</h3>
         <p>書き込む前に気づいた場合は、「書く」画面でレコードを左にスワイプすると編集・削除ができます。書き込んだ後にもう一度変更したい場合は、手順2〜9をもう一度やり直せば、何度でも上書きできます。</p>
+      </div>
+    </div>
+  </section>
+
+  <h2 class="still-title">応用：複数のURLをまとめて1枚のカードに保存する</h2>
+
+  <section class="block">
+    <p class="intro">カードのメモリ容量（約492バイト）の範囲内であれば、1枚のカードに複数のURLを保存しておくこともできます。例えば、よく使う複数サイトのリンク集として1枚にまとめておき、必要なときにNFC Toolsアプリで開きたいものを選ぶ、という使い方ができます。</p>
+
+    <div class="note-box">
+      大切なポイント：<strong>複数のURLを登録しても、スマホにタッチした時に自動で開くのは一番最初（レコード1）のURLだけ</strong>です。2件目以降は、下記の方法でNFC Toolsアプリから手動で開く必要があります。
+    </div>
+
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-body">
+        <h3>基本の手順と同じ方法で、2件目のURLを追加する</h3>
+        <p>前半でご案内した手順2〜6（「書く」→「レコードを追加」→「URL / URI」→「https://」→アドレス入力）と同じ操作で、既存のレコードに続けてもう1件URLを追加できます。</p>
+        <div class="step-shot">
+          <img src="images/nfctools-urlinput-cookpad.jpg?v=2" alt="2件目のURLを入力する画面の例">
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-body">
+        <h3>「書く」画面で、2件のレコードが並んでいることを確認する</h3>
+        <p>「書く」画面に戻ると、1件目・2件目のURLレコードが上から順番に一覧表示されます。この並び順の一番上（レコード1）が、タッチした時に自動で開かれるURLです。内容を確認できたら、「書き込み／○○バイト」をタップしてください。</p>
+        <div class="step-shot">
+          <img src="images/nfctools-writescreen-tworecords.jpg?v=2" alt="書く画面。URLレコードが2件、上から順に並んで表示されている">
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-body">
+        <h3>「スキャンの準備ができました」と表示されたら、カードを近づける</h3>
+        <p>基本の手順と同じように、カードをスマートフォンの背面に数秒間ぴったりと近づけてください。</p>
+        <div class="step-shot">
+          <img src="images/nfctools-scanready-write.jpg?v=2" alt="スキャンの準備ができましたというダイアログ。背後にURLレコードが2件見える">
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-body">
+        <h3>書き込み完了後、「タグ詳細」画面で2件のレコードを確認する</h3>
+        <p>書き込みが成功すると、「タグ詳細」画面にレコード1・レコード2としてそれぞれのURLが表示されます。サイズの欄には、2件分を合わせたバイト数（492バイト中の使用量）が表示されます。</p>
+        <div class="step-shot">
+          <img src="images/nfctools-tagdetail-tworecords.jpg?v=2" alt="タグ詳細画面。レコード1とレコード2、2件のURLレコードが表示されている">
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">5</div>
+      <div class="step-body">
+        <h3>2件目以降のURLを見たい時は、レコードをタップする</h3>
+        <p>「タグ詳細」画面で見たいレコード（この例では「レコード2」）をタップすると、そのURLの詳細（アドレスやQRコードなど）が表示されます。ここで表示されるURLを確認し、必要であればそのままブラウザ等で開くことができます。</p>
+        <div class="step-shot">
+          <img src="images/nfctools-record2-detail.jpg?v=2" alt="レコード2の詳細画面。URLの値やQRコードが表示されている">
+        </div>
+        <p class="caption">カードにタッチしただけではレコード2は自動的に開かれません。見るためには、この手順のように「読む」→「タグ詳細」からご自身でタップする必要があります。</p>
+      </div>
+    </div>
+  </section>
+
+  <h2 class="still-title">タッチした時に開くURLを変更したい場合（カードを消去してやり直す）</h2>
+
+  <section class="block">
+    <p class="intro">「新しく登録したURLの方を、タッチした時に自動で開くようにしたい」という場合は、URLを追加するだけでは目的を達成できません。一度カードの中身をすべて消去してから、開きたいURLだけを登録し直してください。</p>
+
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-body">
+        <h3>NFC Toolsアプリを開き、「その他」をタップする</h3>
+        <p>ホーム画面の4つのボタンのうち、左下の「その他」をタップします。</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-body">
+        <h3>「タグを消去」をタップする</h3>
+        <p>一覧の一番上にある「タグを消去」をタップしてください（「メモリーを初期化」でも同様にカードの内容を空にできます）。</p>
+        <div class="step-shot">
+          <img src="images/nfctools-other-menu.jpg?v=2" alt="その他の画面。一番上に「タグを消去」ボタンがある">
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-body">
+        <h3>「スキャンの準備ができました」と表示されたら、カードを近づける</h3>
+        <p>これまでと同じように、カードをスマートフォンの背面に数秒間ぴったりと近づけてください。認識されると、カードの中身がすべて消去されます。</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-body">
+        <h3>消去できたら、本ページ前半の「基本の書き換え手順」をはじめからやり直す</h3>
+        <p>カードが空になった状態から、タッチした時に開きたいURLだけを1件登録してください。これで、そのURLだけがタッチした時に自動で開かれるようになります。</p>
       </div>
     </div>
   </section>
