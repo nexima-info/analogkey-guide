@@ -163,6 +163,50 @@ h2.still-title {
 
 section.block { margin-bottom: 46px; }
 
+/* plain BASE-style step labels + banners (faithful reproduction) */
+.plain-steps { margin-bottom: 46px; }
+
+p.step-label {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 0 0 14px;
+}
+
+.step-shot-plain {
+  margin: 0 0 32px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+}
+
+h2.section-title-plain {
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0 0 14px;
+  color: var(--navy);
+}
+
+p.plain-intro {
+  color: var(--ink-soft);
+  font-size: 14.5px;
+  margin: 0 0 20px;
+}
+
+p.plain-step {
+  font-size: 14.5px;
+  margin: 0 0 6px;
+  color: var(--ink);
+}
+
+p.plain-note {
+  font-size: 12.5px;
+  color: #8894a3;
+  margin: 0 0 14px;
+}
+
 h2.section-title {
   font-size: 19px;
   font-weight: 700;
