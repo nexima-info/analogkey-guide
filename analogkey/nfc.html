@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NFCカードの読み取り方 | AnalogKey使い方ガイド</title>
-<meta name="description" content="AnalogKeyのNFCカードをスマートフォンにかざしてこのページを開く方法と、うまく読み取れないときの対処法。">
+<meta name="description" content="AnalogKeyのNFCカードをスマートフォンにかざしてこのページを開く方法と、NFC Toolsアプリでカードの記録内容を詳しく読み取る方法。">
 <link rel="stylesheet" href="style.css?v=1">
 </head>
 <body>
@@ -12,7 +12,7 @@
   <div class="wrap">
     <p class="brand">AnalogKey</p>
     <h1>NFCカードの読み取り方</h1>
-    <p class="lede">届いた木製カードには、ご覧いただいている使い方解説サイトのURLが記録されております。スマートフォンにかざすだけで、このページをいつでも呼び出せます。</p>
+    <p class="lede">届いた木製カードには、ご覧いただいている使い方解説サイトのURLが記録されております。スマートフォンにかざすだけで、このページをいつでも呼び出せます。カードに記録されている内容そのものを詳しく確認したい場合は、無料アプリ「NFC Tools」を使う方法もご案内します。</p>
     <nav class="guide-nav">
       <a href="index.html">パスワード生成カードの使い方</a>
       <a href="nfc.html" class="current">NFCカードの読み取り方</a>
@@ -23,6 +23,9 @@
 
 <main class="wrap">
   <section class="block plain-steps">
+    <h2 class="section-title">①お届け時の初期設定：かざすと使い方ページが開きます</h2>
+    <p class="plain-intro">AnalogKeyのNFCカードは、工場出荷時からこの使い方解説サイトのURLがあらかじめ記録された状態でお届けしています。特別な設定をしなくても、下記の手順だけでページを開くことができます。</p>
+
     <p class="plain-step">STEP1：画面ロックを解除しホーム画面を表示</p>
     <p class="plain-step">STEP2：カードをスマホ背面に2〜3秒近づける</p>
 
@@ -79,6 +82,73 @@
       <ul>
         <li>一度ホーム画面に戻り、ロックを解除した状態で再度お試しください</li>
       </ul>
+    </div>
+  </section>
+
+  <h2 class="still-title">②NFC Toolsアプリで記録内容を詳しく読み取る</h2>
+
+  <section class="block">
+    <p class="intro">「カードに本当にこのURLが書き込まれているのか自分の目で確かめたい」「将来的に内容を書き換えたい」という方向けに、無料アプリ「NFC Tools」を使ってカードの記録内容そのものを読み取る方法をご案内します。かざすだけでページが開く通常の使い方では不要な手順ですので、気になる方だけご覧ください。</p>
+
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-body">
+        <h3>「NFC Tools」アプリをインストールする</h3>
+        <p>App Store / Google Playで無料配布されている公式アプリです。</p>
+        <p>
+          iPhoneの方：<a href="https://apps.apple.com/app/id1252962749" target="_blank" rel="noopener">App Storeでダウンロード</a><br>
+          Androidの方：<a href="https://play.google.com/store/apps/details?id=com.wakdev.wdnfc" target="_blank" rel="noopener">Google Playでダウンロード</a>
+        </p>
+        <p class="plain-note">※リンクが切れている場合は、各ストアで「NFC Tools」と検索してお探しください。</p>
+        <div class="shot-grid" style="grid-template-columns: 90px;">
+          <img src="images/nfctools-icon.jpg?v=1" alt="NFC Toolsアプリのアイコン">
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-body">
+        <h3>アプリを開き、「読む」をタップする</h3>
+        <p>NFC Toolsを起動すると「読む」「書く」「その他」「保存済みのタグ」の4つのボタンが表示されます。記録内容を確認したいだけなら、左上の「読む」を選びます（書き換え方は別ページでご案内しています）。</p>
+        <div class="step-shot">
+          <img src="images/nfctools-home.jpg?v=1" alt="NFC Toolsアプリのホーム画面（読む・書く・その他・保存済みのタグ）">
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-body">
+        <h3>「スキャンの準備ができました」と表示されたら、カードを近づける</h3>
+        <p>「読む」をタップすると、すぐに「スキャンの準備ができました」というダイアログが表示されます。この状態でAnalogKeyカードをスマートフォンの背面（iPhoneは上部・カメラレンズ付近が反応しやすい位置です）に数秒間ぴったりと近づけてください。</p>
+        <div class="step-shot">
+          <img src="images/nfctools-scanready.jpg?v=1" alt="スキャンの準備ができましたというダイアログ。NFCタグにアクセス">
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-body">
+        <h3>「タグ詳細」画面に、記録されているURLが表示される</h3>
+        <p>読み取りに成功すると「タグ詳細」画面が自動的に開き、カードに記録されているレコード（URL）が表示されます。ここに、ご覧いただいているこの使い方解説サイトのアドレスが表示されていれば、カードは正常な状態です。</p>
+        <div class="step-shot">
+          <img src="images/nfctools-tagdetail-new.jpg?v=1" alt="タグ詳細画面。記録されているURLレコードが確認できる">
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">5</div>
+      <div class="step-body">
+        <h3>さらに詳しいタグの仕様も確認できる</h3>
+        <p>「タグ詳細」画面を下にスクロールすると、シリアルナンバー・署名の有効性（NXP Public Key）・メモリー情報・データー形式など、カードチップそのものの技術仕様まで確認できます。普段は見る必要のない情報ですが、真贋の確認や技術的な興味がある方はご参照ください。</p>
+        <div class="step-shot">
+          <img src="images/nfctools-tagdetail.jpg?v=1" alt="タグ詳細画面を下にスクロールした状態。シリアルナンバー・ATQA・SAK・署名・メモリー情報などの技術仕様">
+        </div>
+        <p class="caption">「読む」操作だけではカードの記録内容は変わりません。何度確認しても安全です。</p>
+      </div>
     </div>
   </section>
 
