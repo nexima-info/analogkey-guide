@@ -356,11 +356,14 @@ p.intro {
 
 .cta-btn:hover { transform: translateY(-1px); box-shadow: var(--shadow); }
 
-.cta-btn.secondary {
+.cta-btn.current {
   background: #fff;
   color: var(--navy);
-  border: 1px solid var(--line);
+  border: 2px solid var(--navy);
+  box-shadow: none;
+  cursor: default;
 }
+.cta-btn.current:hover { transform: none; box-shadow: none; }
 
 /* key concept box (prominent, before step-by-step instructions) */
 .key-box {
