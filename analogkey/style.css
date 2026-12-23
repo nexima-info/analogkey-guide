@@ -419,3 +419,16 @@ footer a:hover { text-decoration: underline; }
   .site-header h1 { font-size: 23px; }
   .step { flex-direction: column; }
 }
+
+/* phone screenshots: keep tall shots from filling the whole screen */
+.step-shot {
+  width: fit-content;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+.step-shot img {
+  width: auto;
+  max-width: 100%;
+  max-height: min(640px, 80vh);
+}
