@@ -435,3 +435,11 @@ footer a:hover { text-decoration: underline; }
   max-width: 100%;
   max-height: min(640px, 80vh);
 }
+
+/* sub-phase labels inside a step list */
+section.block > p.step-label {
+  text-align: left;
+  margin: 30px 0 12px;
+  padding-left: 10px;
+  border-left: 4px solid var(--blue);
+}
