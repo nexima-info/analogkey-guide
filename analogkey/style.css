@@ -443,3 +443,38 @@ section.block > p.step-label {
   padding-left: 10px;
   border-left: 4px solid var(--blue);
 }
+
+/* two-way choice cards */
+.choice-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  margin: 0 0 18px;
+}
+.choice-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--ink);
+  background: #fff;
+  border: 2px solid var(--blue);
+  border-radius: var(--radius);
+  padding: 20px 18px;
+  box-shadow: var(--shadow-sm);
+  font-size: 15px;
+  line-height: 1.8;
+}
+.choice-card strong { color: var(--navy); font-size: 17px; line-height: 1.6; }
+.choice-tag {
+  align-self: flex-start;
+  background: var(--navy);
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  border-radius: 999px;
+  padding: 3px 12px;
+}
+.choice-go { margin-top: auto; font-weight: 700; color: var(--blue-mid); }
+.choice-card:hover { box-shadow: var(--shadow); }
+html { scroll-behavior: smooth; }

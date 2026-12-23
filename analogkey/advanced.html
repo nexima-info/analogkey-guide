@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NFCカードの書き換え方 | AnalogKey使い方ガイド</title>
 <meta name="description" content="無料アプリ「NFC Tools」を使ってAnalogKeyカードのリンク先を書き換える方法。複数URLの保存方法と、最初に開くURLの変更方法も解説。">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <header class="site-header">
@@ -24,22 +24,38 @@
 <main class="wrap">
   <section class="block" style="margin-top:8px;">
     <div class="key-box">
-      <h2>このページでできること</h2>
+      <h2>はじめに：カードのしくみ</h2>
       <p>お届けしたNFCカードには、<strong>この使い方ガイドのURLが1件</strong>書き込まれています。スマホをかざすとこのガイドが開くのは、そのためです。</p>
-      <p>このページでは、そのURLを<strong>お好きなページのURLに書き換える方法</strong>をご案内します。やることは大きく2つです。</p>
+      <p>このカードには、次の2つの決まりがあります。</p>
       <ol>
-        <li><strong>今入っているURL（このガイド）を消す</strong>（手順2〜4）</li>
-        <li><strong>新しいURLを書き込む</strong>（手順5〜12）</li>
+        <li><strong>かざしたときに開くのは、一番上（1件目）のURLだけ</strong>です。</li>
+        <li>URLは、カードの容量（約492バイト）がいっぱいになるまで、<strong>2件目、3件目…と下に追加</strong>していけます。2件目以降は、かざしただけでは開かず、アプリから選んで開きます。</li>
       </ol>
     </div>
 
+    <h2 class="section-title">どちらの使い方にしますか？</h2>
+    <div class="choice-grid">
+      <a class="choice-card" href="#use-a">
+        <span class="choice-tag">使い方A</span>
+        <strong>かざしたら、好きなページが開くようにしたい</strong>
+        <span>ガイドのURLを消して、開きたいページのURLを1件だけ書き込みます。</span>
+        <span class="choice-go">手順を見る ↓</span>
+      </a>
+      <a class="choice-card" href="#use-b">
+        <span class="choice-tag">使い方B</span>
+        <strong>ガイドは残したまま、よく見るページをまとめておきたい</strong>
+        <span>ガイドのURLはそのままにして、2件目以降にURLを追加します。追加したページはアプリから選んで開きます。</span>
+        <span class="choice-go">手順を見る ↓</span>
+      </a>
+    </div>
+
     <div class="note-box">
-      ご注意：書き換えると、カードをかざしてもこのガイドは開かなくなります。あとで見返したい場合は、このガイドのアドレス（guide.nexima.net）を控えておいてください。このアドレスを同じ手順で書き込み直せば、いつでも元に戻せます。
+      ご注意：使い方Aで書き換えると、カードをかざしてもこのガイドは開かなくなります。あとで見返したい場合は、このガイドのアドレス（guide.nexima.net）を控えておいてください。このアドレスを同じ手順で書き込み直せば、いつでも元に戻せます。
     </div>
   </section>
 
-  <section class="block">
-    <h2 class="section-title">カードのURLを書き換える手順</h2>
+  <section class="block" id="use-a">
+    <h2 class="section-title">使い方A：かざしたときに開くページを変える</h2>
     <p class="intro">先に今のURLを消すのは、消さずに書き込むと、このガイドのURLと新しいURLの2件が入った状態になり、かざしたときに開くのがこのガイドのままになってしまうためです。</p>
 
     <div class="step">
@@ -189,20 +205,20 @@
     </div>
   </section>
 
-  <h2 class="still-title">応用：複数のURLをまとめて1枚のカードに保存する</h2>
+  <h2 class="still-title" id="use-b">使い方B：ガイドを残したまま、URLを追加する</h2>
 
   <section class="block">
-    <p class="intro">カードのメモリ容量（約492バイト）の範囲内であれば、1枚のカードに複数のURLを保存しておくこともできます。例えば、よく使う複数サイトのリンク集として1枚にまとめておき、必要なときにNFC Toolsアプリで開きたいものを選ぶ、という使い方ができます。</p>
+    <p class="intro">ガイドのURL（1件目）はそのまま残し、その下に2件目、3件目…とURLを追加していく使い方です。よく見るページのリンク集として使えます。カードの消去はしません（消去すると、ガイドのURLも消えてしまいます）。NFC Toolsアプリをまだ入れていない場合は、使い方Aの手順1をご覧ください。</p>
 
     <div class="note-box">
-      大切なポイント：<strong>複数のURLを登録しても、スマホにタッチした時に自動で開くのは一番最初（レコード1）のURLだけ</strong>です。2件目以降は、下記の方法でNFC Toolsアプリから手動で開く必要があります。<br>かざしたときに開くURLそのものを変えたい場合は、URLを追加するのではなく、上の「カードのURLを書き換える手順」を最初からやり直してください。
+      大切なポイント：<strong>複数のURLを登録しても、スマホにタッチした時に自動で開くのは一番最初（レコード1）のURLだけ</strong>です。2件目以降は、下記の方法でNFC Toolsアプリから手動で開く必要があります。<br>かざしたときに開くページを変えたい場合は、使い方Aをご覧ください。
     </div>
 
     <div class="step">
       <div class="step-num">1</div>
       <div class="step-body">
         <h3>基本の手順と同じ方法で、2件目のURLを追加する</h3>
-        <p>前半でご案内した手順5〜9（「書く」→「レコードを追加」→「URL / URI」→「https://」→アドレス入力）と同じ操作で、既存のレコードに続けてもう1件URLを追加できます（この場合はカードを消去する必要はありません。消去すると1件目のURLも消えてしまいます）。</p>
+        <p>使い方Aの手順5〜9（「書く」→「レコードを追加」→「URL / URI」→「https://」→アドレス入力）と同じ操作で、既存のレコードに続けてもう1件URLを追加できます（この場合はカードを消去する必要はありません。消去すると1件目のURLも消えてしまいます）。</p>
         <div class="step-shot">
           <img src="images/nfctools-urlinput-cookpad.jpg?v=3" alt="2件目のURLを入力する画面の例">
         </div>
