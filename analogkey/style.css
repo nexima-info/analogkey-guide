@@ -584,7 +584,7 @@ main.help-page { padding-top: 24px; }
 .help-item summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: 10px; }
 .help-answer { padding: 2px 18px 20px; font-size: 17px; }
 .help-answer p { margin: 0; }
-.help-answer p + p { margin-top: 12px; }
+.help-answer p + p, .help-answer .pw-line + p { margin-top: 12px; }
 
 .help-memo, .help-note { margin: 14px 0 0; font-size: 16px; color: var(--ink-soft); }
 .help-note { margin-top: 28px; }
