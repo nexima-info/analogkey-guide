@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NFCカードの読み取り方 | AnalogKey使い方ガイド</title>
 <meta name="description" content="AnalogKeyのNFCカードをスマートフォンにかざしてこのページを開く方法と、NFC Toolsアプリでカードの記録内容を詳しく読み取る方法。">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <header class="site-header">
@@ -17,6 +17,7 @@
       <a href="index.html">パスワード生成カードの使い方</a>
       <a href="nfc.html" class="current">NFCカードの読み取り方</a>
       <a href="advanced.html">NFCカードの書き換え方</a>
+      <a href="passphrase.html">合言葉とサイト別の対応</a>
     </nav>
   </div>
 </header>
@@ -60,12 +61,18 @@
     </div>
 
     <div class="issue-card">
-      <h3>スマートフォンのNFC機能がオフになっている</h3>
-      <p>多くの機種では初期設定でオンになっていますが、オフにしている場合は手動でオンにする必要があります。</p>
+      <h3>スマートフォンのNFCが使える状態になっていない</h3>
+      <p>お使いの機種によって、確認するところが違います。</p>
       <ul>
-        <li><strong>iPhone：</strong>設定アプリをお持ちでない場合も、コントロールセンターにNFC読み取りは常時待機しています。読み取れない場合は「設定 &gt; 一般 &gt; NFC」の項目があるか確認してください（機種により表示されない場合があります）</li>
+        <li><strong>iPhone XS・XR以降、SE（第2世代）以降：</strong>NFCをオンにする操作は必要ありません。カメラやウォレットを使っているときと、機内モードのときは読み取れないので、カメラなどを閉じ、機内モードをオフにしてください</li>
+        <li><strong>iPhone 7・8・X：</strong>コントロールセンターを開き、「NFCタグリーダー」を押してからカードをかざしてください</li>
         <li><strong>Android：</strong>「設定 &gt; 接続済みの端末（または接続設定）&gt; NFC」からオンに切り替えてください</li>
       </ul>
+    </div>
+
+    <div class="issue-card">
+      <h3>どうしても読み取れない、NFCに対応していない</h3>
+      <p>スマートフォンやパソコンのブラウザで「guide.nexima.net」と入力すると、同じページを開けます。NFCが使えなくても、アルミカードでのパスワード作りには影響ありません。</p>
     </div>
 
     <div class="issue-card">
@@ -156,6 +163,7 @@
     <a class="cta-btn" href="index.html">①パスワード生成カードの使い方</a>
     <span class="cta-btn current" aria-current="page">②NFCカードの読み取り方（このページ）</span>
     <a class="cta-btn" href="advanced.html">③NFCカードの書き換え方</a>
+    <a class="cta-btn" href="passphrase.html">④合言葉とサイト別の対応</a>
   </div>
 </main>
 

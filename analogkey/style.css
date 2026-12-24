@@ -478,3 +478,95 @@ section.block > p.step-label {
 .choice-go { margin-top: auto; font-weight: 700; color: var(--blue-mid); }
 .choice-card:hover { box-shadow: var(--shadow); }
 html { scroll-behavior: smooth; }
+
+/* ---------- passphrase page ---------- */
+h2.still-title { scroll-margin-top: 12px; text-wrap: balance; }
+
+.toc-list a {
+  font-weight: 700;
+  color: var(--blue-mid);
+  text-underline-offset: 4px;
+}
+
+/* password samples: green = card, orange = basic passphrase, purple = second passphrase */
+.pw {
+  display: inline-block;
+  font-family: Consolas, Menlo, "Roboto Mono", monospace;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  padding: 5px 10px;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+.pw-card { background: #d3f3cc; color: #14521a; }
+.pw-key { background: #ffdcb0; color: #8a3a00; }
+.pw-second { background: #e4d9fb; color: #4a2391; }
+.pw-cap { font-size: 13px; color: var(--ink-soft); }
+
+.pw-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.pw-compare { display: grid; gap: 14px; margin: 0 0 24px; }
+.pw-row {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+}
+.pw-row-strong { border: 2px solid var(--blue); }
+.pw-title { margin: 0 0 10px; font-weight: 700; color: var(--navy); }
+.pw-parts { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; }
+.pw-part { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.pw-plus { font-weight: 700; line-height: 38px; }
+
+.limit-list { display: grid; gap: 12px; margin-bottom: 16px; }
+.limit-item {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px 20px;
+  box-shadow: var(--shadow-sm);
+}
+.limit-q { margin: 0 0 4px; font-weight: 700; color: #b03024; }
+.limit-a { margin: 0; font-size: 15px; }
+
+.memo-sample {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: #f3e3c8;
+  color: #4b3214;
+  font-weight: 700;
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin: 0 0 14px;
+}
+
+.url-sample { font-size: 17px; overflow-wrap: anywhere; }
+.url-sample b { color: #b03024; font-size: 21px; }
+.issue-card p.after-list { margin-top: 10px; }
+
+/* larger body text for reading-heavy pages */
+.large-text > .key-box:first-child { margin-top: 28px; }
+.large-text .intro,
+.large-text .issue-card p,
+.large-text .issue-card ul,
+.large-text .step-body p,
+.large-text .limit-a,
+.large-text .key-box p,
+.large-text .key-box ul,
+.large-text .note-box { font-size: 16px; line-height: 1.8; }
+.large-text .issue-card h3,
+.large-text .step-body h3,
+.large-text .limit-q { font-size: 17px; }
+.large-text .pw-cap { font-size: 14px; }
+.large-text section.block .key-box { margin-top: 24px; }
+
+.pw-line + p { margin-top: 14px; }
