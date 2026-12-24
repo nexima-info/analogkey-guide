@@ -446,18 +446,10 @@ section.block > p.step-label {
 
 h2.still-title { scroll-margin-top: 12px; text-wrap: balance; }
 
-/* quiet link to the help page (kept lighter than the three guide pages) */
-nav.guide-nav a.help {
-  background: none;
-  border-color: transparent;
-  padding-left: 4px;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-.help-link { margin: 26px 0 0; text-align: center; font-size: 15px; }
-.help-link a { color: var(--blue-mid); font-weight: 700; text-underline-offset: 4px; }
+/* button from step 5 to the next page */
+.next-btn { font-size: 17px; margin-bottom: 10px; }
 
-/* short notes after step 5 on the first page */
+/* short notes on the passphrase page */
 .tips { margin: 0 0 36px; }
 .tip {
   background: #fff;
@@ -472,13 +464,7 @@ nav.guide-nav a.help {
 .tip p.tip-note, .help-answer p.tip-note { margin-top: 6px; font-size: 14px; color: var(--ink-soft); }
 .tip .pw { font-size: 17px; padding: 5px 8px; }
 
-/* ---------- special sites page ---------- */
-.help-header { padding: 30px 0 32px; }
-.help-header h1 { margin-bottom: 4px; }
-.site-header.help-header p.lede { font-size: 17px; }
-.help-header nav.guide-nav { margin-top: 16px; }
-.help-header nav.guide-nav a { font-size: 15px; }
-main.help-page { padding-top: 24px; }
+main.help-page { padding-top: 28px; }
 
 /* password samples: green = card, orange = basic passphrase, purple = second passphrase */
 .pw {
@@ -611,3 +597,6 @@ section.block p.plain-intro { font-size: 16px; }
 .write-notes { margin-top: 20px; font-size: 16px; }
 .write-notes ul { margin: 0; padding-left: 1.2em; }
 .write-notes li + li { margin-top: 6px; }
+.cta-btn { text-wrap: balance; }
+.tip .pw-line { margin-top: 8px; }
+.tip .pw-line + p { margin-top: 10px; }
