@@ -470,7 +470,7 @@ h2.still-title { scroll-margin-top: 12px; text-wrap: balance; }
 
 main.help-page { padding-top: 28px; }
 
-/* password samples: green = card, orange = basic passphrase, purple = second passphrase */
+/* password samples: green = card, orange = basic passphrase */
 .pw {
   display: inline-block;
   font-family: Consolas, Menlo, "Roboto Mono", monospace;
@@ -483,7 +483,6 @@ main.help-page { padding-top: 28px; }
 }
 .pw-card { background: #d3f3cc; color: #14521a; }
 .pw-key { background: #ffdcb0; color: #8a3a00; }
-.pw-second { background: #e4d9fb; color: #4a2391; }
 .pw-cap { font-size: 15px; color: var(--ink-soft); }
 .pw-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 12px; }
 .pw-parts { display: flex; justify-content: center; gap: 8px; align-items: flex-start; }
@@ -605,3 +604,4 @@ section.block p.plain-intro { font-size: 16px; }
 .tip .pw-line { margin-top: 8px; }
 .tip .pw-line + p { margin-top: 10px; }
 #bank { scroll-margin-top: 16px; }
+.tip-banner { width: calc(100% + 28px); max-width: none; height: auto; margin: 10px -14px 0; }
