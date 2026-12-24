@@ -541,7 +541,7 @@ main.help-page { padding-top: 28px; }
 .help-answer p { margin: 0; }
 .help-answer p + p, .help-answer .pw-line + p { margin-top: 12px; }
 
-.help-memo, .help-note { margin: 14px 0 0; font-size: 16px; color: var(--ink-soft); }
+.help-note { margin: 14px 0 0; font-size: 16px; color: var(--ink-soft); }
 .help-note { margin-top: 28px; }
 
 .url-sample { font-size: 18px; overflow-wrap: anywhere; }
@@ -605,3 +605,6 @@ section.block p.plain-intro { font-size: 16px; }
 .tip .pw-line + p { margin-top: 10px; }
 #bank { scroll-margin-top: 16px; }
 .tip-banner { width: calc(100% + 28px); max-width: none; height: auto; margin: 10px -14px 0; }
+.plain-banner { width: 100%; margin: 0 0 16px; border-radius: 14px; border: 1px solid var(--line, #dfe5ee); }
+.memo-tip { margin-top: 22px; }
+.help-answer .tip-banner + p { margin-top: 16px; }
