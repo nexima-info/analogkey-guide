@@ -469,6 +469,7 @@ nav.guide-nav a.help {
 }
 .tip h2 { margin: 0 0 4px; font-size: 18px; color: var(--navy); }
 .tip p { margin: 0; font-size: 16px; }
+.tip p.tip-note { margin-top: 6px; font-size: 14px; color: var(--ink-soft); }
 .tip .pw { font-size: 17px; padding: 5px 8px; }
 
 /* ---------- special sites page ---------- */
