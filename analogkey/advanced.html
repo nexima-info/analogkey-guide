@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NFCカードの書き換え方 | AnalogKey使い方ガイド</title>
 <meta name="description" content="無料アプリ「NFC Tools」を使ってAnalogKeyカードのリンク先を書き換える方法。複数URLの保存方法と、最初に開くURLの変更方法も解説。">
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 <header class="site-header">
   <div class="wrap">
     <p class="brand">AnalogKey</p>
     <h1>NFCカードの書き換え方</h1>
-    <p class="lede">無料アプリ「NFC Tools」を使えば、カードに記録されているリンク先を、ご自身で自由に書き換えることができます。難しい操作はありません。順番に進めていただくだけで大丈夫です。</p>
+    <p class="lede">NFC合言葉カードをかざしたときの動きを、好きなものに変えられます。変えなくても、そのまま使えます。</p>
     <nav class="guide-nav">
       <a href="index.html">パスワード生成カードの使い方</a>
       <a href="nfc.html">NFCカードの読み取り方</a>
@@ -23,268 +23,260 @@
 </header>
 
 <main class="wrap">
-  <section class="block" style="margin-top:8px;">
-    <div class="key-box">
-      <h2>はじめに：カードのしくみ</h2>
-      <p>お届けしたNFCカードには、<strong>この使い方ガイドのURLが1件</strong>書き込まれています。スマホをかざすとこのガイドが開くのは、そのためです。</p>
-      <p>このカードには、次の3つの決まりがあります。</p>
-      <ol>
-        <li><strong>かざしたときに開くのは、一番上（1件目）のURLだけ</strong>です。</li>
-        <li>URLは、カードの容量（約492バイト）がいっぱいになるまで、<strong>2件目、3件目…と下に追加</strong>していけます。2件目以降は、かざしただけでは開かず、アプリから選んで開きます。</li>
-        <li>アプリの画面でURLを消したり追加したりしても、<strong>「書き込み」を押してカードをかざすまで、カードの中身は変わりません</strong>。</li>
-      </ol>
+  <section class="block first-block">
+    <div class="app-box">
+      <p><strong>準備：</strong>無料アプリ「NFC Tools」を入れます。</p>
+      <p class="app-links">
+        <a href="https://apps.apple.com/app/id1252962749" target="_blank" rel="noopener">iPhoneの方</a>
+        <a href="https://play.google.com/store/apps/details?id=com.wakdev.wdnfc" target="_blank" rel="noopener">Androidの方</a>
+      </p>
+      <p class="app-note"><img src="images/nfctools-icon.jpg?v=2" alt="NFC Toolsアプリのアイコン">このオレンジ色のアイコンが目印です。</p>
+    </div>
+    <p class="help-lead">やりたいことを1つ押してください。手順が開きます。</p>
+    <div class="help-list">
+    <details class="help-item" id="use-tel">
+      <summary><span>家族に電話できるカードにする<small>おすすめ</small></span></summary>
+      <div class="help-answer help-steps">
+        <p class="fold-intro">かざすと「発信」の通知が出て、押すと電話がかかります。病院など、緊急時にかけたい番号にも便利です。番号は、カードをかざした人なら誰でも読めます。</p>
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <h3>NFC Toolsを開き、「書く」を押す</h3>
+            <p>アプリを開くと、オレンジ色のボタンが4つ並んでいます。上から2番目の「書く」を押してください。</p>
+            <div class="step-shot">
+              <img src="images/a-home-write.jpg?v=2" alt="NFC Toolsのホーム画面。「書く」ボタンを緑の枠で囲んでいる">
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <h3>一覧にURLが残っていたら、削除する</h3>
+            <p>URLが出ていたら、指で左になぞり、赤いゴミ箱を押します。何も出ていなければ、次へ進みます。</p>
+            <div class="step-shot">
+              <img src="images/a-list-swipe.jpg?v=2" alt="書く画面。一覧に残っているURLを緑の枠で囲んでいる。ここを左になぞる">
+            </div>
+            <div class="step-shot">
+              <img src="images/a-list-delete.jpg?v=2" alt="左になぞると右側に赤いゴミ箱ボタンが出る。ゴミ箱を緑の枠で囲んでいる">
+            </div>
+            <div class="note-box">ご注意：ここで消えるのは、アプリの画面の中だけです。「書き込み」を押してカードをかざすまで、カードの中身は変わりません。</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <h3>「レコードを追加」を押す</h3>
+            <p>一覧が空になったら、一番上のオレンジ色のボタン「レコードを追加」を押します。</p>
+            <div class="step-shot">
+              <img src="images/a-add-record.jpg?v=2" alt="書く画面。「レコードを追加」ボタンを緑の枠で囲んでいる">
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <h3>「電話番号」を押して、番号を入れる</h3>
+            <p>一覧を下へ動かして「電話番号」を選びます。かけたい番号を入れて、右上の「✓」を押します。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">5</div>
+          <div class="step-body">
+            <h3>「書き込み」を押す</h3>
+            <p>電話番号が1件だけ出ていることを確かめて、「書き込み」を押します。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">6</div>
+          <div class="step-body">
+            <h3>「スキャンの準備ができました」と出たら、カードをかざす</h3>
+            <p>この画面が出たら、カードをスマホの背面（iPhoneは上の方、カメラの近く）にぴったり当てて、数秒そのまま待ちます。書き込みが終わると、画面が切り替わります。</p>
+            <div class="step-shot">
+              <img src="images/a-scan.jpg?v=2" alt="スキャンの準備ができましたの画面">
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">7</div>
+          <div class="step-body">
+            <h3>できたか確かめる</h3>
+            <p>ホーム画面に戻り、もう一度カードをかざすと、画面の上に「○○に発信」という通知が出ます。通知を押すと電話がかかります。通知の出方は、機種や設定によって異なります。</p>
+            <div class="step-shot">
+              <img src="images/tel-notification.jpg?v=1" alt="iPhoneの通知。「電話」NFCタグ、○○に発信と表示されている（番号は伏せています）">
+            </div>
+            <p class="caption">※画像の番号部分はモザイクで伏せています。</p>
+          </div>
+        </div>
+      </div>
+    </details>
+    <details class="help-item" id="use-a">
+      <summary>好きなページが開くカードにする</summary>
+      <div class="help-answer help-steps">
+        <p class="fold-intro">緑の枠で囲んだところを、順番に押していくだけです。5分ほどで終わります。</p>
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <h3>開きたいページのアドレスをコピーしておく</h3>
+            <p>開きたいページをSafariやChromeで開き、「共有」ボタンから「コピー」を押します。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <h3>NFC Toolsを開き、「書く」を押す</h3>
+            <p>アプリを開くと、オレンジ色のボタンが4つ並んでいます。上から2番目の「書く」を押してください。</p>
+            <div class="step-shot">
+              <img src="images/a-home-write.jpg?v=2" alt="NFC Toolsのホーム画面。「書く」ボタンを緑の枠で囲んでいる">
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <h3>一覧にURLが残っていたら、削除する</h3>
+            <p>URLが出ていたら、指で左になぞり、赤いゴミ箱を押します。何も出ていなければ、次へ進みます。</p>
+            <div class="step-shot">
+              <img src="images/a-list-swipe.jpg?v=2" alt="書く画面。一覧に残っているURLを緑の枠で囲んでいる。ここを左になぞる">
+            </div>
+            <div class="step-shot">
+              <img src="images/a-list-delete.jpg?v=2" alt="左になぞると右側に赤いゴミ箱ボタンが出る。ゴミ箱を緑の枠で囲んでいる">
+            </div>
+            <div class="note-box">ご注意：ここで消えるのは、アプリの画面の中だけです。「書き込み」を押してカードをかざすまで、カードの中身は変わりません。</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <h3>「レコードを追加」を押す</h3>
+            <p>一覧が空になったら、一番上のオレンジ色のボタン「レコードを追加」を押します。</p>
+            <div class="step-shot">
+              <img src="images/a-add-record.jpg?v=2" alt="書く画面。「レコードを追加」ボタンを緑の枠で囲んでいる">
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">5</div>
+          <div class="step-body">
+            <h3>「URL / URI」を押す</h3>
+            <p>追加できるものの一覧が出てきます。上から2番目の「URL / URI」を押してください。</p>
+            <div class="step-shot">
+              <img src="images/a-url-type.jpg?v=2" alt="レコードを追加の一覧。「URL / URI」を緑の枠で囲んでいる">
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">6</div>
+          <div class="step-body">
+            <h3>入力欄に、コピーしたアドレスを貼り付ける</h3>
+            <p>下の黒い入力欄（薄い文字で「www.wakdev.com」と出ている欄）を長押しし、「ペースト」を押します。手順1でコピーしたアドレスが入ります。</p>
+            <div class="step-shot">
+              <img src="images/a-url-blank.jpg?v=2" alt="URL入力画面。空の入力欄を緑の枠で囲んでいる">
+            </div>
+            <div class="step-shot">
+              <img src="images/a-url-paste.jpg?v=2" alt="アドレスを貼り付けた状態。右上のチェックマークを緑の枠で囲んでいる">
+            </div>
+            <p class="caption">貼り付けたら、右上の「✓」を押して確定します。※上の段にある「https://」はそのままで大丈夫です。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">7</div>
+          <div class="step-body">
+            <h3>URLが1件だけなのを確かめて、「書き込み」を押す</h3>
+            <p>「書く」の画面に戻ります。オレンジ色のボタンの下に、貼り付けたアドレスが1件だけ表示されていればOKです。3番目のボタン「書き込み」を押してください。</p>
+            <div class="step-shot">
+              <img src="images/a-write.jpg?v=2" alt="書く画面。アドレスが1件だけ表示され、「書き込み」ボタンを緑の枠で囲んでいる">
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">8</div>
+          <div class="step-body">
+            <h3>「スキャンの準備ができました」と出たら、カードをかざす</h3>
+            <p>この画面が出たら、カードをスマホの背面（iPhoneは上の方、カメラの近く）にぴったり当てて、数秒そのまま待ちます。書き込みが終わると、画面が自動で切り替わります。</p>
+            <div class="step-shot">
+              <img src="images/a-scan.jpg?v=2" alt="スキャンの準備ができましたの画面">
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">9</div>
+          <div class="step-body">
+            <h3>できたか確かめる</h3>
+            <p>アプリを閉じてホーム画面に戻り、もう一度カードをスマホにかざしてみてください。手順1でコピーしたページが開けば完成です。<br>うまくいかないときは、スマホのケースを外して、当てる位置を少しずつずらしてみてください。</p>
+          </div>
+        </div>
+      </div>
+    </details>
+    <details class="help-item" id="use-b">
+      <summary>ガイドを残して、ページを追加する</summary>
+      <div class="help-answer help-steps">
+        <p class="fold-intro">追加したページは、かざしただけでは開きません。アプリから選んで開きます。</p>
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <h3>追加したいアドレスを貼り付ける</h3>
+            <p>開きたいページのアドレスをコピーしておきます。NFC Toolsで「書く」→「レコードを追加」→「URL / URI」の順に押し、アドレスを貼り付けて、右上の「✓」を押します。</p>
+            <div class="step-shot">
+              <img src="images/b-urlinput.jpg?v=1" alt="2件目のURLを入力する画面の例">
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <h3>2件並んでいるのを確かめて、「書き込み」を押す</h3>
+            <p>一番上がガイド、その下が追加したページです。ガイドのURLは消さないでください。</p>
+            <div class="step-shot">
+              <img src="images/b-write-two.jpg?v=1" alt="書く画面。URLレコードが2件、上から順に並んで表示されている">
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <h3>カードをかざす</h3>
+            <p>スマホの裏側にぴったり当てて、数秒待ちます。これで追加は完了です。</p>
+            <div class="step-shot">
+              <img src="images/nfctools-scanready-write.jpg?v=3" alt="スキャンの準備ができましたというダイアログ。背後にURLレコードが2件見える">
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <h3>追加したページを見るときは、「読む」を押す</h3>
+            <p>アプリの一番上の「読む」を押して、カードをかざします。</p>
+            <div class="step-shot">
+              <img src="images/b-home-read.jpg?v=1" alt="NFC Toolsのホーム画面。「読む」ボタンを緑の枠で囲んでいる">
+            </div>
+            <p>記録したURLが並びます。見たいもの（この例では「レコード2」）を押します。</p>
+            <div class="step-shot">
+              <img src="images/b-tagdetail-record2.jpg?v=1" alt="タグ詳細画面。レコード1とレコード2、2件のURLレコードが表示されている">
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">5</div>
+          <div class="step-body">
+            <h3>「値」のURLを押す</h3>
+            <p>緑の枠で囲んだURLを押すと、そのページが開きます。</p>
+            <div class="step-shot">
+              <img src="images/b-record2-value.jpg?v=1" alt="レコード2の詳細画面。「値」のURLを緑の枠で囲んでいる">
+            </div>
+          </div>
+        </div>
+      </div>
+    </details>
     </div>
 
-    <h2 class="section-title">どの使い方にしますか？</h2>
-    <div class="choice-grid">
-      <a class="choice-card" href="#use-a">
-        <span class="choice-tag">使い方A</span>
-        <strong>かざしたら、好きなページが開くようにしたい</strong>
-        <span>ガイドのURLを消して、開きたいページのURLを1件だけ書き込みます。</span>
-        <span class="choice-go">手順を見る ↓</span>
-      </a>
-      <a class="choice-card" href="#use-b">
-        <span class="choice-tag">使い方B</span>
-        <strong>ガイドは残したまま、よく見るページをまとめておきたい</strong>
-        <span>ガイドのURLはそのままにして、2件目以降にURLを追加します。追加したページはアプリから選んで開きます。</span>
-        <span class="choice-go">手順を見る ↓</span>
-      </a>
-      <a class="choice-card" href="#use-tel">
-        <span class="choice-tag">おすすめ</span>
-        <strong>かざすだけで、家族に電話できるようにしたい</strong>
-        <span>電話番号を1件だけ書き込みます。ご家族や病院など、緊急時にかけたい番号に。</span>
-        <span class="choice-go">手順を見る ↓</span>
-      </a>
-    </div>
-
-    <div class="note-box">
-      ご注意：使い方Aで書き換えると、カードをかざしてもこのガイドは開かなくなります。あとで見返したい場合は、このガイドのアドレス（guide.nexima.net）を控えておいてください。このアドレスを同じ手順で書き込み直せば、いつでも元に戻せます。
+    <div class="note-box write-notes">
+      <ul>
+        <li><strong>合言葉やパスワードは、カードに書き込まないでください。</strong></li>
+        <li>アプリの「タグをロック」は押さないでください。二度と書き換えられなくなります。</li>
+        <li>ガイドが開くカードに戻すには、「guide.nexima.net」を書き込みます。</li>
+      </ul>
     </div>
   </section>
-
-  <section class="block" id="use-a">
-    <h2 class="section-title">使い方A：かざしたときに開くページを変える</h2>
-    <p class="intro">緑の枠で囲んだところを、順番に押していくだけです。所要時間は5分ほどです。ご家族と一緒に設定するのもおすすめです。</p>
-
-    <div class="step">
-      <div class="step-num">1</div>
-      <div class="step-body">
-        <h3>「NFC Tools」アプリをインストールする</h3>
-        <p>App Store / Google Playで無料配布されている公式アプリです。</p>
-        <p>
-          iPhoneの方：<a href="https://apps.apple.com/app/id1252962749" target="_blank" rel="noopener">App Storeでダウンロード</a><br>
-          Androidの方：<a href="https://play.google.com/store/apps/details?id=com.wakdev.wdnfc" target="_blank" rel="noopener">Google Playでダウンロード</a>
-        </p>
-        <p class="plain-note">※リンクが切れている場合は、各ストアで「NFC Tools」と検索してお探しください。</p>
-        <div class="shot-grid" style="grid-template-columns: 90px;">
-          <img src="images/nfctools-icon.jpg?v=2" alt="NFC Toolsアプリのアイコン">
-        </div>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">2</div>
-      <div class="step-body">
-        <h3>開きたいページのアドレスをコピーしておく</h3>
-        <p>カードをかざしたときに開きたいページを、SafariやChromeなどで開きます。画面の下（または上）にある「共有」ボタンを押し、「コピー」を選んでください。これで、ページのアドレスがスマホに記憶されます。</p>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">3</div>
-      <div class="step-body">
-        <h3>NFC Toolsを開き、「書く」を押す</h3>
-        <p>アプリを開くと、オレンジ色のボタンが4つ並んでいます。上から2番目の「書く」を押してください。</p>
-        <div class="step-shot">
-          <img src="images/a-home-write.jpg?v=2" alt="NFC Toolsのホーム画面。「書く」ボタンを緑の枠で囲んでいる">
-        </div>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">4</div>
-      <div class="step-body">
-        <h3>一覧にURLが残っていたら、削除する</h3>
-        <p>「書く」の画面で、オレンジ色のボタンの下にURLが表示されている場合は、そのURLを指で左になぞります（左にスワイプ）。右側に赤いゴミ箱のボタンが出てくるので、押して削除してください。何も表示されていなければ、この手順はとばして次へ進みます。</p>
-        <div class="step-shot">
-          <img src="images/a-list-swipe.jpg?v=2" alt="書く画面。一覧に残っているURLを緑の枠で囲んでいる。ここを左になぞる">
-        </div>
-        <div class="step-shot">
-          <img src="images/a-list-delete.jpg?v=2" alt="左になぞると右側に赤いゴミ箱ボタンが出る。ゴミ箱を緑の枠で囲んでいる">
-        </div>
-        <div class="note-box">ご注意：<strong>ここで削除しても、消えるのはアプリの画面の中だけです。カードの中身はまだ変わっていません。</strong>このあと手順8で「書き込み」を押し、カードをかざしたときに、はじめてカードの中身が置き換わります。途中でやめると、カードは元のままです。</div>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">5</div>
-      <div class="step-body">
-        <h3>「レコードを追加」を押す</h3>
-        <p>一覧が空になったら、一番上のオレンジ色のボタン「レコードを追加」を押します。</p>
-        <div class="step-shot">
-          <img src="images/a-add-record.jpg?v=2" alt="書く画面。「レコードを追加」ボタンを緑の枠で囲んでいる">
-        </div>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">6</div>
-      <div class="step-body">
-        <h3>「URL / URI」を押す</h3>
-        <p>追加できるものの一覧が出てきます。上から2番目の「URL / URI」を押してください。</p>
-        <div class="step-shot">
-          <img src="images/a-url-type.jpg?v=2" alt="レコードを追加の一覧。「URL / URI」を緑の枠で囲んでいる">
-        </div>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">7</div>
-      <div class="step-body">
-        <h3>入力欄に、コピーしたアドレスを貼り付ける</h3>
-        <p>下の黒い入力欄（薄い文字で「www.wakdev.com」と出ている欄）を長押しし、「ペースト」を押します。手順2でコピーしたアドレスが入ります。</p>
-        <div class="step-shot">
-          <img src="images/a-url-blank.jpg?v=2" alt="URL入力画面。空の入力欄を緑の枠で囲んでいる">
-        </div>
-        <div class="step-shot">
-          <img src="images/a-url-paste.jpg?v=2" alt="アドレスを貼り付けた状態。右上のチェックマークを緑の枠で囲んでいる">
-        </div>
-        <p class="caption">貼り付けたら、右上の「✓」を押して確定します。※上の段にある「https://」はそのままで大丈夫です。</p>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">8</div>
-      <div class="step-body">
-        <h3>URLが1件だけなのを確かめて、「書き込み」を押す</h3>
-        <p>「書く」の画面に戻ります。オレンジ色のボタンの下に、貼り付けたアドレスが1件だけ表示されていればOKです。3番目のボタン「書き込み」を押してください。</p>
-        <div class="step-shot">
-          <img src="images/a-write.jpg?v=2" alt="書く画面。アドレスが1件だけ表示され、「書き込み」ボタンを緑の枠で囲んでいる">
-        </div>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">9</div>
-      <div class="step-body">
-        <h3>「スキャンの準備ができました」と出たら、カードをかざす</h3>
-        <p>この画面が出たら、カードをスマホの背面（iPhoneは上の方、カメラの近く）にぴったり当てて、数秒そのまま待ちます。書き込みが終わると、画面が自動で切り替わります。</p>
-        <div class="step-shot">
-          <img src="images/a-scan.jpg?v=2" alt="スキャンの準備ができましたの画面">
-        </div>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">10</div>
-      <div class="step-body">
-        <h3>できたか確かめる</h3>
-        <p>アプリを閉じてホーム画面に戻り、もう一度カードをスマホにかざしてみてください。手順2でコピーしたページが開けば完成です。<br>うまくいかないときは、スマホのケースを外して、当てる位置を少しずつずらしてみてください。</p>
-      </div>
-    </div>
-
-  </section>
-
-  <h2 class="still-title" id="use-b">使い方B：ガイドを残したまま、URLを追加する</h2>
-
-  <section class="block">
-    <p class="intro">ガイドのURL（1件目）はそのまま残し、その下に2件目、3件目…とURLを追加していく使い方です。よく見るページのリンク集として使えます。「書く」画面の一覧にあるガイドのURLは削除しないでください（削除すると、ガイドのURLもカードから消えてしまいます）。NFC Toolsアプリをまだ入れていない場合は、使い方Aの手順1をご覧ください。</p>
-
-    <div class="note-box">
-      大切なポイント：<strong>複数のURLを登録しても、スマホにタッチした時に自動で開くのは一番最初（レコード1）のURLだけ</strong>です。2件目以降は、下記の方法でNFC Toolsアプリから手動で開く必要があります。<br>かざしたときに開くページを変えたい場合は、使い方Aをご覧ください。
-    </div>
-
-    <div class="step">
-      <div class="step-num">1</div>
-      <div class="step-body">
-        <h3>基本の手順と同じ方法で、2件目のURLを追加する</h3>
-        <p>使い方Aの手順3・5〜7（「書く」→「レコードを追加」→「URL / URI」→アドレスを貼り付け）と同じ操作で、一覧に残っているガイドのURLの下に、もう1件URLを追加できます（使い方Aの手順4の削除は行いません）。最後に「書き込み」→カードをかざす、で完了です。</p>
-        <div class="step-shot">
-          <img src="images/b-urlinput.jpg?v=1" alt="2件目のURLを入力する画面の例">
-        </div>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">2</div>
-      <div class="step-body">
-        <h3>「書く」画面で、2件のレコードが並んでいることを確認する</h3>
-        <p>「書く」画面に戻ると、1件目・2件目のURLレコードが上から順番に一覧表示されます。この並び順の一番上（レコード1）が、タッチした時に自動で開かれるURLです。内容を確認できたら、「書き込み／○○バイト」をタップしてください。</p>
-        <div class="step-shot">
-          <img src="images/b-write-two.jpg?v=1" alt="書く画面。URLレコードが2件、上から順に並んで表示されている">
-        </div>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">3</div>
-      <div class="step-body">
-        <h3>「スキャンの準備ができました」と表示されたら、カードを近づける</h3>
-        <p>基本の手順と同じように、カードをスマートフォンの背面に数秒間ぴったりと近づけてください。</p>
-        <div class="step-shot">
-          <img src="images/nfctools-scanready-write.jpg?v=3" alt="スキャンの準備ができましたというダイアログ。背後にURLレコードが2件見える">
-        </div>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">4</div>
-      <div class="step-body">
-        <h3>書き込み完了後、「読む」ボタンを押してカードの内容を読み込み、2件のレコードを確認する</h3>
-        <p>アプリのホーム画面に戻り、一番上のオレンジ色のボタン「読む」を押します。「スキャンの準備ができました」と出たら、カードをかざしてください。</p>
-        <div class="step-shot">
-          <img src="images/b-home-read.jpg?v=1" alt="NFC Toolsのホーム画面。「読む」ボタンを緑の枠で囲んでいる">
-        </div>
-        <p>読み込みが終わると「タグ詳細」画面が開き、レコード1・レコード2としてそれぞれのURLが表示されます。サイズの欄には、2件分を合わせたバイト数（492バイト中の使用量）が表示されます。</p>
-        <div class="step-shot">
-          <img src="images/b-tagdetail-record2.jpg?v=1" alt="タグ詳細画面。レコード1とレコード2、2件のURLレコードが表示されている">
-        </div>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">5</div>
-      <div class="step-body">
-        <h3>2件目以降のURLを見たい時は、レコードをタップする</h3>
-        <p>手順4で開いた「タグ詳細」画面で、見たいレコード（この例では「レコード2」）をタップすると、そのURLの詳細（アドレスやQRコードなど）が表示されます。ここで表示されるURLを確認し、必要であればそのままブラウザ等で開くことができます。</p>
-        <div class="step-shot">
-          <img src="images/b-record2-value.jpg?v=1" alt="レコード2の詳細画面。「値」のURLを緑の枠で囲んでいる">
-        </div>
-        <p class="caption"><strong>緑の枠で囲んだ「値」のURLを押すと、そのページが開きます。</strong><br>カードにタッチしただけではレコード2は自動的に開かれません。見るためには、この手順のように「読む」→「タグ詳細」からご自身でタップする必要があります。</p>
-      </div>
-    </div>
-  </section>
-
-  <h2 class="still-title" id="use-tel">おすすめ：かざすだけで家族に電話できるカード</h2>
-
-  <section class="block">
-    <p class="intro">カードに電話番号を書き込んでおくと、スマホにかざすだけで「発信」の通知が出て、押せばすぐに電話がかかります。電話帳を探すのが難しいご高齢の方や、お子さまに持たせるのにおすすめです。ご家族の番号や病院の番号など、緊急時にかけたい番号を登録しておくと便利です。</p>
-
-    <div class="step">
-      <div class="step-num">1</div>
-      <div class="step-body">
-        <h3>使い方Aと同じ手順で、URLの代わりに電話番号を書き込む</h3>
-        <p>使い方Aの手順3〜5（「書く」→一覧を空にする→「レコードを追加」）のあと、一覧を下へスクロールして「電話番号」を選び、かけたい番号を入力して「✓」を押します。あとは「書き込み」→カードをかざす、で完了です。</p>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">2</div>
-      <div class="step-body">
-        <h3>カードをかざして、通知を押す</h3>
-        <p>スマホにカードをかざすと、画面の上に「○○に発信」という通知が出ます。通知を押すと電話がかかります。通知の出方は、機種や設定によって異なります。</p>
-        <div class="step-shot">
-          <img src="images/tel-notification.jpg?v=1" alt="iPhoneの通知。「電話」NFCタグ、○○に発信と表示されている（番号は伏せています）">
-        </div>
-        <p class="caption">※画像の番号部分はモザイクで伏せています。</p>
-      </div>
-    </div>
-
-    <div class="note-box">
-      ご注意：電話番号は、カードをかざした人なら誰でも読み取れます。カードを落とすと、拾った人にも番号が見えます。<strong>合言葉やパスワードは、絶対にNFCに書き込まないでください。</strong>また、NFC Toolsの「さらにオプション」にある「タグをロック」は押さないでください。二度と書き換えられなくなります。
-    </div>
-  </section>
-
 
   <div class="cta-row">
     <a class="cta-btn" href="index.html">①パスワード生成カードの使い方</a>

@@ -444,41 +444,6 @@ section.block > p.step-label {
   border-left: 4px solid var(--blue);
 }
 
-/* two-way choice cards */
-.choice-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 14px;
-  margin: 0 0 18px;
-}
-.choice-card {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  text-decoration: none;
-  color: var(--ink);
-  background: #fff;
-  border: 2px solid var(--blue);
-  border-radius: var(--radius);
-  padding: 20px 18px;
-  box-shadow: var(--shadow-sm);
-  font-size: 15px;
-  line-height: 1.8;
-}
-.choice-card strong { color: var(--navy); font-size: 17px; line-height: 1.6; }
-.choice-tag {
-  align-self: flex-start;
-  background: var(--navy);
-  color: #fff;
-  font-weight: 700;
-  font-size: 13px;
-  border-radius: 999px;
-  padding: 3px 12px;
-}
-.choice-go { margin-top: auto; font-weight: 700; color: var(--blue-mid); }
-.choice-card:hover { box-shadow: var(--shadow); }
-html { scroll-behavior: smooth; }
-
 h2.still-title { scroll-margin-top: 12px; text-wrap: balance; }
 
 /* quiet link to the help page (kept lighter than the three guide pages) */
@@ -504,6 +469,7 @@ nav.guide-nav a.help {
 }
 .tip h2 { margin: 0 0 4px; font-size: 18px; color: var(--navy); }
 .tip p { margin: 0; font-size: 16px; }
+.tip p.tip-note, .help-answer p.tip-note { margin-top: 6px; font-size: 14px; color: var(--ink-soft); }
 .tip .pw { font-size: 17px; padding: 5px 8px; }
 
 /* ---------- special sites page ---------- */
@@ -595,3 +561,53 @@ main.help-page { padding-top: 24px; }
 @media (max-width: 374px) {
   .basic-box .pw { font-size: 20px; padding: 5px 7px; }
 }
+
+/* ---------- step lists that open on tap (NFC pages) ---------- */
+.first-block { margin-top: 28px; }
+.plain-intro strong { color: #c0392b; }
+section.block p.plain-intro { font-size: 16px; }
+.help-item summary small {
+  display: block;
+  width: fit-content;
+  margin-top: 2px;
+  font-size: 13px;
+  color: #8a3a00;
+  background: #ffdcb0;
+  border-radius: 999px;
+  padding: 1px 10px;
+}
+.help-steps { padding: 2px 12px 12px; }
+.help-steps .step { padding: 18px 14px; margin-bottom: 12px; box-shadow: none; background: var(--paper); gap: 10px; }
+.help-steps .step-body h3 { font-size: 17px; }
+.help-steps .step-body p, .help-steps .note-box { font-size: 16px; }
+.help-steps .step-body .caption { font-size: 14px; color: var(--ink-soft); }
+.help-steps .step-body .step-shot + p { margin-top: 16px; }
+.help-answer p.fold-intro { margin: 0 6px 14px; font-size: 16px; }
+.help-answer p.app-end { margin: 4px 6px 6px; font-size: 16px; }
+
+.app-box {
+  background: #eaf2fb;
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  font-size: 17px;
+}
+.app-box p { margin: 0; }
+.app-box p.app-links { display: flex; gap: 10px; margin: 10px 0; }
+.app-links a {
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--navy);
+  background: #fff;
+  border: 2px solid var(--blue);
+  border-radius: 10px;
+  padding: 10px 6px;
+}
+.app-box p.app-note { display: flex; align-items: center; gap: 10px; font-size: 15px; color: var(--ink-soft); }
+.app-note img { width: 40px; border-radius: 8px; }
+.write-notes { margin-top: 20px; font-size: 16px; }
+.write-notes ul { margin: 0; padding-left: 1.2em; }
+.write-notes li + li { margin-top: 6px; }
