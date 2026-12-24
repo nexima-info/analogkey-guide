@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>合言葉とサイト別の対応 | AnalogKey使い方ガイド</title>
 <meta name="description" content="AnalogKeyの合言葉の決め方、2段目の専用合言葉の使い方、文字数や記号に制限があるサイトへの対応、カードをなくしたときの対処をご案内します。">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <header class="site-header">
@@ -63,6 +63,7 @@
         <li>書いたカードは、人の目に触れない場所で保管してください</li>
         <li>アルミカードと一緒に持ち歩かないでください</li>
         <li>サイトのIDや、完成したパスワードは書かないでください</li>
+        <li>合言葉やカードの写真を、SNSなどに載せないでください</li>
       </ul>
     </div>
   </section>
@@ -116,13 +117,13 @@
 
     <div class="note-box">
       <strong>重要なサイトどうしで、同じパスワードになったとき</strong><br>
-      違うサイトでも、カードから読み取る8文字が同じになることがあります。たとえば2つの銀行が同じ8文字になった場合です。その場合は、片方のパスワードの最後に、サイト名の最初の2文字を足してください（例：makuakeなら「ma」）。それでも同じになるときは、片方だけAnalogKeyを使わない別のパスワードにします。
+      違うサイトでも、カードから読み取る8文字が同じになることがあります。たとえば2つの銀行が同じ8文字になった場合です。その場合は、片方のパスワードの最後に、サイト名の最初の2文字を足してください（例：makuakeなら「ma」）。それでも同じになるときは、片方だけAnalogKeyを使わない別のパスワードにします。特に大切なサイトは、最初から別のパスワードにするか、サイトが対応していればパスキーを使う方法もあります。
     </div>
   </section>
 
   <h2 class="still-title" id="limits">「このパスワードは使えません」と出たとき</h2>
   <section class="block">
-    <p class="intro">サイトによって、使える文字や文字数が決まっています。まずいつもの作り方で試し、使えなかったときだけ、下の方法で直してください。</p>
+    <p class="intro">サイトによって、使える文字や文字数が決まっています。カードの8文字に5文字以上の合言葉を足すと、合計13文字以上になります。まずこの作り方で試し、使えなかったときだけ、下の方法で直してください。</p>
 
     <div class="limit-list">
       <div class="limit-item">
@@ -132,7 +133,7 @@
       </div>
       <div class="limit-item">
         <p class="limit-q">決められた記号しか使えない</p>
-        <p class="limit-a">合言葉の記号を、そのサイトで使える記号に替えます。</p>
+        <p class="limit-a">合言葉の記号を、そのサイトで使える記号に替えます。「-」「.」「_」「#」「+」は使えるサイトが比較的多いですが、サイトに書かれた条件を優先してください。</p>
         <div class="pw-line"><span class="pw pw-card">byk1Rbhm</span><span class="pw pw-key">Sakura5-</span></div>
       </div>
       <div class="limit-item">
@@ -147,24 +148,30 @@
       </div>
       <div class="limit-item">
         <p class="limit-q">文字数が足りない（15文字以上など）</p>
-        <p class="limit-a">合言葉を2回続けて入れます。</p>
-        <div class="pw-line"><span class="pw pw-card">byk1Rbhm</span><span class="pw pw-key">Sakura5!Sakura5!</span></div>
+        <p class="limit-a">合言葉を2回続けて入れます。合言葉が5文字だと、1回では合計13文字ですが、2回で18文字になります。合言葉が8文字なら、1回で合計16文字になるので、15文字以上のサイトでもそのまま使えます。</p>
+        <div class="pw-line"><span class="pw pw-card">byk1Rbhm</span><span class="pw pw-key">Sora5Sora5</span></div>
       </div>
       <div class="limit-item">
         <p class="limit-q">文字数が多すぎる（12文字までなど）</p>
-        <p class="limit-a">合言葉はそのままにして、カードから読む文字を減らします。上限が12文字で合言葉が8文字なら、カードから読むのは最初の4文字です。</p>
+        <p class="limit-a">合言葉はそのままにして、カードから読む文字を、うしろから減らします。上限が12文字のときの例です。</p>
+        <p class="limit-a">合言葉が5文字：カードは7文字</p>
+        <div class="pw-line"><span class="pw pw-card">byk1Rbh</span><span class="pw pw-key">Sora5</span></div>
+        <p class="limit-a">合言葉が8文字：カードは4文字</p>
         <div class="pw-line"><span class="pw pw-card">byk1</span><span class="pw pw-key">Sakura5!</span></div>
+        <p class="limit-a">カードから読む文字を減らすと、大文字や数字が入らないことがあります。合言葉に大文字、小文字、数字を入れておけば、減らしても3種類がそろいます。</p>
       </div>
       <div class="limit-item">
         <p class="limit-q">同じ文字を続けて使えない</p>
-        <p class="limit-a">つなぎ目で同じ文字が並んでいたら、カードから読む文字を1つ減らします。</p>
+        <p class="limit-a">カードの文字と合言葉のつなぎ目で同じ文字が並んでいたら、カードから読む文字を1つ減らします。合言葉の中で並んでいるときは、そのサイトだけ別のパスワードにします。</p>
       </div>
     </div>
 
     <div class="issue-card">
       <h3>重要なサイトで、長すぎて入らないとき</h3>
-      <p>基本の合言葉を外し、「カードの8文字＋専用の合言葉」にします。それでも長いときは、カードから読む文字を減らします。</p>
+      <p>基本の合言葉を外し、「カードの8文字＋専用の合言葉」にします。</p>
       <div class="pw-line"><span class="pw pw-card">byk1Rbhm</span><span class="pw pw-second">Umi37</span></div>
+      <p>それでも長いときは、カードから読む文字を減らします。上限が12文字なら、次のようになります。</p>
+      <div class="pw-line"><span class="pw pw-card">byk1Rbh</span><span class="pw pw-second">Umi37</span></div>
     </div>
 
     <div class="issue-card">
@@ -180,7 +187,8 @@
       <p>NFC合言葉カードの表面はメモスペースです。いつもと違う作り方をしたサイトは、条件だけを短く書いておくと、次に迷いません。</p>
       <div class="memo-sample">
         <span>○○銀行：記号なし</span>
-        <span>△△ショップ：カード4文字</span>
+        <span>△△ショップ：カード7文字</span>
+        <span>□□サイト：合言葉2回</span>
       </div>
       <p>パスワードそのものは書かないでください。</p>
     </div>
@@ -197,7 +205,13 @@
     </div>
     <div class="issue-card">
       <h3>数字が入っているサイト</h3>
-      <p>最初の2文字に数字があるときは、アルミカード裏面の「数字変換早見表」で英字に置き換えます。2文字とも数字の場合も同じです。</p>
+      <p>最初の2文字に数字があるときは、アルミカード裏面の「数字変換早見表」で英字に置き換えます。</p>
+      <ul>
+        <li>1文字目が数字：「7n」は「sn」</li>
+        <li>2文字目が数字：「a8」は「au」</li>
+        <li>2文字とも数字：「24」は「dk」</li>
+      </ul>
+      <p class="after-list">置き換えたあとは、いつもと同じ作り方です。</p>
     </div>
     <div class="issue-card">
       <h3>アプリや、アドレスが分かりにくいサイト</h3>
@@ -234,6 +248,10 @@
     <div class="issue-card">
       <h3>1つのサイトだけ、パスワードを変えたい</h3>
       <p>合言葉を変えると、ほかのサイトのパスワードも変わってしまいます。1つだけ変えたいときは、そのサイトだけAnalogKeyを使わない別のパスワードにしてください。</p>
+    </div>
+    <div class="issue-card">
+      <h3>スマホやパソコンが壊れた、買い替えた</h3>
+      <p>カードと合言葉があれば、新しい機械でも同じパスワードを作り直せます。ただし、サイトによっては、電話番号やメールでの本人確認が別に必要です。</p>
     </div>
     <div class="issue-card">
       <h3>家族に引き継ぎたい</h3>

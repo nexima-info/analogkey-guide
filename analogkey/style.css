@@ -568,3 +568,5 @@ h2.still-title { scroll-margin-top: 12px; text-wrap: balance; }
 .large-text .limit-q { font-size: 17px; }
 .large-text .pw-cap { font-size: 14px; }
 .large-text section.block .key-box { margin-top: 24px; }
+
+.pw-line + p { margin-top: 14px; }
