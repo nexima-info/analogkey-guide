@@ -446,8 +446,12 @@ section.block > p.step-label {
 
 h2.still-title { scroll-margin-top: 12px; text-wrap: balance; }
 
-/* button from step 5 to the next page */
+/* buttons that lead to the next thing to do */
 .next-btn { font-size: 17px; margin-bottom: 10px; }
+.tips .next-btn { margin: 16px 0 36px; }
+.first-box { margin: 28px 0 0; }
+.first-box p { margin: 0 0 10px; font-size: 17px; font-weight: 700; }
+.first-box .cta-btn { font-size: 17px; }
 
 /* short notes on the passphrase page */
 .tips { margin: 0 0 36px; }
@@ -600,3 +604,4 @@ section.block p.plain-intro { font-size: 16px; }
 .cta-btn { text-wrap: balance; }
 .tip .pw-line { margin-top: 8px; }
 .tip .pw-line + p { margin-top: 10px; }
+#bank { scroll-margin-top: 16px; }
