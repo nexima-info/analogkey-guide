@@ -87,9 +87,9 @@ nav.guide-nav {
 
 nav.guide-nav a {
   text-decoration: none;
-  font-size: 13px;
+  font-size: 17px;
   font-weight: 600;
-  padding: 9px 16px;
+  padding: 9px 18px;
   border-radius: 999px;
   background: rgba(255,255,255,0.12);
   border: 1px solid rgba(255,255,255,0.28);
@@ -613,3 +613,10 @@ main > .owner-top { margin: 26px 0; padding: 16px 18px; background: #fff; border
 .owner-note { margin: 28px 0 32px; font-size: 15px; line-height: 1.8; }
 .owner-note p { margin: 0; }
 .owner-note .owner-title { font-weight: 700; margin-bottom: 4px; }
+.video-poster { position: absolute; inset: 0; display: block; }
+.video-poster img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 560px) {
+  .site-header { padding: 28px 0 30px; }
+  nav.guide-nav { margin-top: 18px; flex-direction: column; gap: 7px; }
+  nav.guide-nav a { padding: 7px 16px; border-radius: 12px; white-space: normal; }
+}
