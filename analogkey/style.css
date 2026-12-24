@@ -609,3 +609,7 @@ section.block p.plain-intro { font-size: 16px; }
 .memo-tip { margin-top: 22px; }
 .help-answer .tip-banner + p { margin-top: 16px; }
 .alert-mark { background: #fff34d; color: #c00000; font-weight: 700; padding: 2px 4px; border-radius: 3px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.owner-bar { margin: 0; padding: 8px 16px; background: #fdf5e3; color: #5f4a14; font-size: 14px; line-height: 1.5; text-align: center; }
+.owner-note { margin: 28px 0 32px; font-size: 15px; line-height: 1.8; }
+.owner-note p { margin: 0; }
+.owner-note .owner-title { font-weight: 700; margin-bottom: 4px; }
