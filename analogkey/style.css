@@ -479,14 +479,40 @@ section.block > p.step-label {
 .choice-card:hover { box-shadow: var(--shadow); }
 html { scroll-behavior: smooth; }
 
-/* ---------- passphrase page ---------- */
 h2.still-title { scroll-margin-top: 12px; text-wrap: balance; }
 
-.toc-list a {
-  font-weight: 700;
-  color: var(--blue-mid);
+/* quiet link to the help page (kept lighter than the three guide pages) */
+nav.guide-nav a.help {
+  background: none;
+  border-color: transparent;
+  padding-left: 4px;
+  text-decoration: underline;
   text-underline-offset: 4px;
 }
+.help-link { margin: 26px 0 0; text-align: center; font-size: 15px; }
+.help-link a { color: var(--blue-mid); font-weight: 700; text-underline-offset: 4px; }
+
+/* short notes after step 5 on the first page */
+.tips { margin: 0 0 36px; }
+.tip {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin-bottom: 10px;
+  box-shadow: var(--shadow-sm);
+}
+.tip h2 { margin: 0 0 4px; font-size: 18px; color: var(--navy); }
+.tip p { margin: 0; font-size: 16px; }
+.tip .pw { font-size: 17px; padding: 5px 8px; }
+
+/* ---------- special sites page ---------- */
+.help-header { padding: 30px 0 32px; }
+.help-header h1 { margin-bottom: 4px; }
+.site-header.help-header p.lede { font-size: 17px; }
+.help-header nav.guide-nav { margin-top: 16px; }
+.help-header nav.guide-nav a { font-size: 15px; }
+main.help-page { padding-top: 24px; }
 
 /* password samples: green = card, orange = basic passphrase, purple = second passphrase */
 .pw {
@@ -502,71 +528,70 @@ h2.still-title { scroll-margin-top: 12px; text-wrap: balance; }
 .pw-card { background: #d3f3cc; color: #14521a; }
 .pw-key { background: #ffdcb0; color: #8a3a00; }
 .pw-second { background: #e4d9fb; color: #4a2391; }
-.pw-cap { font-size: 13px; color: var(--ink-soft); }
+.pw-cap { font-size: 15px; color: var(--ink-soft); }
+.pw-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 12px; }
+.pw-parts { display: flex; justify-content: center; gap: 8px; align-items: flex-start; }
+.pw-part { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.pw-plus { font-weight: 700; line-height: 46px; }
 
-.pw-line {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
-  margin-top: 12px;
-}
-
-.pw-compare { display: grid; gap: 14px; margin: 0 0 24px; }
-.pw-row {
-  background: var(--card);
-  border: 1px solid var(--line);
+.basic-box {
+  background: #fff;
+  border: 3px solid var(--blue);
   border-radius: var(--radius);
-  padding: 18px 20px;
+  padding: 20px 12px 18px;
+  text-align: center;
   box-shadow: var(--shadow-sm);
 }
-.pw-row-strong { border: 2px solid var(--blue); }
-.pw-title { margin: 0 0 10px; font-weight: 700; color: var(--navy); }
-.pw-parts { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; }
-.pw-part { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
-.pw-plus { font-weight: 700; line-height: 38px; }
+.basic-box h2 { margin: 0 0 14px; font-size: 22px; color: var(--navy); }
+.basic-box .pw { font-size: 24px; padding: 6px 10px; }
 
-.limit-list { display: grid; gap: 12px; margin-bottom: 16px; }
-.limit-item {
-  background: var(--card);
-  border: 1px solid var(--line);
+.help-lead { text-wrap: pretty; margin: 26px 0 0; font-size: 17px; font-weight: 700; }
+.help-list { margin-top: 12px; }
+
+.help-item {
+  background: #fff;
+  border: 2px solid #c9d3e6;
   border-radius: 12px;
-  padding: 16px 20px;
-  box-shadow: var(--shadow-sm);
+  margin-bottom: 10px;
 }
-.limit-q { margin: 0 0 4px; font-weight: 700; color: #b03024; }
-.limit-a { margin: 0; font-size: 15px; }
-
-.memo-sample {
+.help-item[open] { border-color: var(--blue); }
+.help-item summary {
   display: flex;
-  flex-direction: column;
-  gap: 4px;
-  background: #f3e3c8;
-  color: #4b3214;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 62px;
+  padding: 10px 14px 10px 18px;
+  font-size: 18px;
   font-weight: 700;
-  border-radius: 10px;
-  padding: 14px 18px;
-  margin: 0 0 14px;
+  line-height: 1.5;
+  cursor: pointer;
+  list-style: none;
 }
+.help-item summary::-webkit-details-marker { display: none; }
+.help-item summary::after {
+  content: "開く";
+  flex: none;
+  min-width: 68px;
+  text-align: center;
+  font-size: 15px;
+  color: #fff;
+  background: var(--blue-mid);
+  border-radius: 999px;
+  padding: 6px 12px;
+}
+.help-item[open] summary::after { content: "閉じる"; color: var(--navy); background: #e3e9f4; }
+.help-item summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: 10px; }
+.help-answer { padding: 2px 18px 20px; font-size: 17px; }
+.help-answer p { margin: 0; }
+.help-answer p + p { margin-top: 12px; }
 
-.url-sample { font-size: 17px; overflow-wrap: anywhere; }
-.url-sample b { color: #b03024; font-size: 21px; }
-.issue-card p.after-list { margin-top: 10px; }
+.help-memo, .help-note { margin: 14px 0 0; font-size: 16px; color: var(--ink-soft); }
+.help-note { margin-top: 28px; }
 
-/* larger body text for reading-heavy pages */
-.large-text > .key-box:first-child { margin-top: 28px; }
-.large-text .intro,
-.large-text .issue-card p,
-.large-text .issue-card ul,
-.large-text .step-body p,
-.large-text .limit-a,
-.large-text .key-box p,
-.large-text .key-box ul,
-.large-text .note-box { font-size: 16px; line-height: 1.8; }
-.large-text .issue-card h3,
-.large-text .step-body h3,
-.large-text .limit-q { font-size: 17px; }
-.large-text .pw-cap { font-size: 14px; }
-.large-text section.block .key-box { margin-top: 24px; }
+.url-sample { font-size: 18px; overflow-wrap: anywhere; }
+.url-sample b { color: #b03024; font-size: 22px; }
 
-.pw-line + p { margin-top: 14px; }
+@media (max-width: 374px) {
+  .basic-box .pw { font-size: 20px; padding: 5px 7px; }
+}
