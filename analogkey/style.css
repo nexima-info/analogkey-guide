@@ -620,11 +620,12 @@ main > .owner-top { margin: 26px 0; padding: 16px 18px; background: #fff; border
   nav.guide-nav { margin-top: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   nav.guide-nav a { display: flex; align-items: center; justify-content: center; min-height: 58px; padding: 5px 4px; border-radius: 12px; font-size: 16px; line-height: 1.4; text-align: center; white-space: normal; word-break: keep-all; }
 }
-.first-shot { margin-top: 26px; }
-.video-note { text-align: center; }
 .app-case { margin-top: 10px; }
 .use-list { list-style: none; margin: 16px 0 0; padding: 0; }
 .use-list li { background: #fff; border: 2px solid #cfdceb; border-radius: 14px; padding: 14px 18px; margin: 0 0 12px; font-size: 17px; line-height: 1.7; }
 .use-list strong { display: block; font-size: 20px; line-height: 1.5; color: var(--navy); }
 .use-warn { margin: 18px 0; font-size: 17px; line-height: 1.9; }
-.video-note { margin-bottom: 26px; }
+.use-pics li { padding: 0 18px 14px; overflow: hidden; }
+.use-pics img { display: block; max-width: none; width: calc(100% + 36px); height: auto; margin: 0 -18px 12px; }
+.small-shot { max-width: 460px; margin: 16px auto 0; }
+@media (min-width: 700px) { .use-pics { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; } .use-pics li { margin: 0; } }
