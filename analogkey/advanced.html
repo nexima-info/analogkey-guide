@@ -109,7 +109,7 @@
           <div class="step-num">7</div>
           <div class="step-body">
             <h3>できたか確かめる</h3>
-            <p>ホーム画面に戻り、もう一度カードをかざすと、画面の上に「○○に発信」という通知が出ます。通知を押すと電話がかかります。通知の出方は、機種や設定によって異なります。</p>
+            <p>ホーム画面に戻り、<span style="display:inline-block">もう一度</span>カードをかざすと、画面の上に「○○に発信」という通知が出ます。通知を押すと電話がかかります。通知の出方は、機種や設定によって異なります。</p>
             <div class="step-shot">
               <img src="images/tel-notification.jpg?v=1" alt="iPhoneの通知。「電話」NFCタグ、○○に発信と表示されている（番号は伏せています）">
             </div>
@@ -166,8 +166,8 @@
         <div class="step">
           <div class="step-num">5</div>
           <div class="step-body">
-            <h3>「URL / URI」を押す</h3>
-            <p>追加できるものの一覧が出てきます。上から2番目の「URL / URI」を押してください。</p>
+            <h3><span style="display:inline-block">「URL / URI」</span>を押す</h3>
+            <p>追加できるものの一覧が出てきます。上から2番目の<span style="display:inline-block">「URL / URI」</span>を押してください。</p>
             <div class="step-shot">
               <img src="images/a-url-type.jpg?v=2" alt="レコードを追加の一覧。「URL / URI」を緑の枠で囲んでいる">
             </div>
@@ -211,7 +211,7 @@
           <div class="step-num">9</div>
           <div class="step-body">
             <h3>できたか確かめる</h3>
-            <p>アプリを閉じてホーム画面に戻り、もう一度カードをスマホにかざしてみてください。手順1でコピーしたページが開けば完成です。<br>うまくいかないときは、スマホのケースを外して、当てる位置を少しずつずらしてみてください。</p>
+            <p>アプリを閉じてホーム画面に戻り、<span style="display:inline-block">もう一度</span>カードをスマホにかざしてみてください。手順1でコピーしたページが開けば完成です。<br>うまくいかないときは、スマホのケースを外して、当てる位置を少しずつずらしてみてください。</p>
           </div>
         </div>
       </div>
@@ -224,7 +224,7 @@
           <div class="step-num">1</div>
           <div class="step-body">
             <h3>追加したいURLを貼り付ける</h3>
-            <p>開きたいページのURLをコピーしておきます。NFC Toolsで「書く」→「レコードを追加」→「URL / URI」の順に押し、URLを貼り付けて、右上の「✓」を押します。</p>
+            <p>開きたいページのURLをコピーしておきます。NFC Toolsで「書く」→「レコードを追加」→<span style="display:inline-block">「URL / URI」</span>の順に押し、URLを貼り付けて、右上の「✓」を押します。</p>
             <div class="step-shot">
               <img src="images/b-urlinput.jpg?v=1" alt="2件目のURLを入力する画面の例">
             </div>
@@ -307,5 +307,14 @@
 <footer>
   <p><a href="https://shop.nexima.net/">Nexima ショップ</a> ｜ &copy; Nexima</p>
 </footer>
+<script src="js/budoux-ja.min.js"></script>
+<script>
+// 言葉の途中で改行しないように、文の切れ目に改行してよい印（wbr）を入れる（iPhone対策）。文を直すときは、HTMLの文をそのまま直せばよい。
+{
+  const cutter = document.createElement('budoux-ja').parser.htmlProcessor;
+  cutter.separator = document.createElement('wbr');
+  cutter.applyToElement(document.body);
+}
+</script>
 </body>
 </html>
