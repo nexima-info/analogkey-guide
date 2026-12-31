@@ -629,3 +629,5 @@ main > .owner-top { margin: 26px 0; padding: 16px 18px; background: #fff; border
 .use-pics img { display: block; max-width: none; width: calc(100% + 36px); height: auto; margin: 0 -18px 12px; }
 .small-shot { max-width: 460px; margin: 16px auto 0; }
 @media (min-width: 700px) { .use-pics { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; } .use-pics li { margin: 0; } }
+/* 直書きの例の真下に、テープの例を置く（パソコンの2列でも横に並べない） */
+@media(min-width:700px){.pair li:nth-child(1){grid-area:1/1}.pair li:nth-child(2){grid-area:2/1}.pair li:nth-child(3){grid-area:1/2}.pair li:nth-child(4){grid-area:2/2}}
