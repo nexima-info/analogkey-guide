@@ -53,7 +53,7 @@
       <summary>iPhoneで読み取れない</summary>
       <div class="help-answer">
         <p>カメラやウォレットを閉じ、機内モードをオフにしてください。</p>
-        <p><strong>iPhone 7・8・Xの方：</strong>コントロールセンターの「NFCタグリーダー」を押してから、かざしてください。</p>
+        <p><strong>iPhone 7・8・<span style="display:inline-block">Xの方：</span></strong>コントロールセンターの「NFCタグリーダー」を押してから、かざしてください。</p>
       </div>
     </details>
     <details class="help-item">
@@ -149,5 +149,14 @@
 <footer>
   <p><a href="https://shop.nexima.net/">Nexima ショップ</a> ｜ &copy; Nexima</p>
 </footer>
+<script src="js/budoux-ja.min.js"></script>
+<script>
+// 言葉の途中で改行しないように、文の切れ目に改行してよい印（wbr）を入れる（iPhone対策）。文を直すときは、HTMLの文をそのまま直せばよい。
+{
+  const cutter = document.createElement('budoux-ja').parser.htmlProcessor;
+  cutter.separator = document.createElement('wbr');
+  cutter.applyToElement(document.body);
+}
+</script>
 </body>
 </html>

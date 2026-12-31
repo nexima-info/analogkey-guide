@@ -109,5 +109,14 @@
 <footer>
   <p><a href="https://shop.nexima.net/">Nexima ショップ</a> ｜ &copy; Nexima</p>
 </footer>
+<script src="js/budoux-ja.min.js"></script>
+<script>
+// 言葉の途中で改行しないように、文の切れ目に改行してよい印（wbr）を入れる（iPhone対策）。文を直すときは、HTMLの文をそのまま直せばよい。
+{
+  const cutter = document.createElement('budoux-ja').parser.htmlProcessor;
+  cutter.separator = document.createElement('wbr');
+  cutter.applyToElement(document.body);
+}
+</script>
 </body>
 </html>
