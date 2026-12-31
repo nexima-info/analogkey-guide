@@ -46,10 +46,16 @@
     <details class="help-item">
       <summary>アルミカードをなくしたとき</summary>
       <div class="help-answer">
-        <p><strong>アルミカードだけなくした：</strong>左上の「Ver」の番号が同じカードがあれば、同じパスワードを作れます。番号を控えておいてください。</p>
+        <p><strong>アルミカードだけなくした：</strong>左上の「Ver」の番号が同じカードがあれば、同じパスワードを作れます。</p>
+        <p>届いたら、アルミカード左上の「Ver」の番号を、NFC合言葉カードにも書いておいてください。買い直すときは、この番号でご注文いただけます。</p>
         <img class="tip-banner" src="images/guide-version.jpg?v=4" width="1200" height="1433" alt="アルミカードの左上を拡大した図。見本のカードにはVer0と書いてある。お手元のアルミカードの番号を控えておいてください。0は見本です。">
+        <img class="tip-banner" src="images/use-tape.jpg?v=2" width="960" height="540" loading="lazy" alt="NFC合言葉カードの左上に、ベージュのマスキングテープを貼り、黒い油性ペンでVer1と書いた例">
+        <p class="tip-note">NFC合言葉カードの左上に「Ver1」と書いた例です。番号は、お手元のアルミカードに合わせてください。鉛筆で、カードに直に書いてもかまいません。</p>
         <p><mark class="alert-mark">注文時に「紛失したので、バージョン〇〇の再注文です」と特記してください。</mark></p>
         <p class="tip-note">〇〇には、控えておいた番号を入れます。</p>
+        <p>念のための備えとして、アルミカードの表面の文字を、紙に書き写しておくこともできます。</p>
+        <p>書き写した紙は、合言葉の控えとは別の場所に保管してください。</p>
+        <p>ご本人の控えとしてだけ、お使いください。</p>
         <p><strong>合言葉を知られた：</strong>新しい合言葉に変え、各サイトのパスワードも変更してください。</p>
       </div>
     </details>
@@ -82,5 +88,14 @@
 <footer>
   <p><a href="https://shop.nexima.net/">Nexima ショップ</a> ｜ &copy; Nexima</p>
 </footer>
+<script src="js/budoux-ja.min.js"></script>
+<script>
+// 言葉の途中で改行しないように、文の切れ目に改行してよい印（wbr）を入れる（iPhone対策）。文を直すときは、HTMLの文をそのまま直せばよい。
+{
+  const cutter = document.createElement('budoux-ja').parser.htmlProcessor;
+  cutter.separator = document.createElement('wbr');
+  cutter.applyToElement(document.body);
+}
+</script>
 </body>
 </html>
